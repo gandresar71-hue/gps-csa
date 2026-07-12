@@ -1,0 +1,14 @@
+GPS CSA - COMPILACIÓN GRATUITA EN GITHUB
+
+1. Cree una cuenta en github.com.
+2. Cree un repositorio nuevo llamado GPS-CSA.
+3. Suba TODOS los archivos y carpetas de este ZIP.
+4. Abra la pestaña Actions.
+5. Entre a “Compilar APK GPS CSA”.
+6. Presione “Run workflow”.
+7. Al terminar, descargue GPS_CSA_APK.
+8. Abra el ZIP descargado y encontrará app-debug.apk.
+9. Envíe ese APK al celular e instálelo.
+
+La app muestra velocidad actual, alerta por exceso y aviso de 5 señales PARE.
+Las coordenadas de las señales se agregan en StopSigns.kt.
